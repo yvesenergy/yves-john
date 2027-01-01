@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="description" id="meta-desc" content="Yves John — Spécialiste automatisation IA, CRM GoHighLevel, WordPress & Shopify, création motion design. Full remote, français et anglais couramment.">
+<meta name="description" id="meta-desc" content="Yves John — Spécialiste automatisation IA, CRM GoHighLevel, WordPress & Shopify, création motion design. Full remote.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Yves John">
 <meta property="og:title" content="Yves John — Automatisation IA, CRM & CMS">
-<meta property="og:description" content="Vos leads se qualifient tout seuls. Systèmes d'automatisation IA, CRM GoHighLevel, WordPress & Shopify — full remote, français et anglais couramment.">
+<meta property="og:description" content="Vos leads se qualifient tout seuls. Systèmes d'automatisation IA, CRM GoHighLevel, WordPress & Shopify — full remote.">
 <meta property="og:image" content="assets/asset-8e40487bf169.jpg">
 <meta property="og:image:alt" content="Yves John, portrait tête et épaules, moitié du visage dans l'ombre, chemise noire sur fond anthracite">
 <meta name="twitter:card" content="summary_large_image">
@@ -208,10 +208,6 @@ html[data-theme="light"] .theme-btn .ico-moon{display:none}
              radial-gradient(ellipse 54% 34% at 66% 80%,rgba(200,255,61,.14),transparent 70%)}
 .hero-photo img{width:100%;height:auto;display:block;
   filter:drop-shadow(0 22px 40px var(--shadow)) drop-shadow(0 0 30px rgba(57,230,255,.16))}
-.lang-badge{position:absolute;top:96px;right:28px;z-index:6;display:inline-flex;align-items:center;gap:9px;
-  border:1px solid var(--line);border-radius:999px;padding:9px 16px;background:var(--glass2);backdrop-filter:blur(8px);
-  font-family:"JetBrains Mono",monospace;font-size:.8rem;font-weight:600;color:var(--muted)}
-.lang-badge i{width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan);flex:none}
 .hero-inner{position:relative;width:min(1380px,100% - 40px);margin-inline:auto}
 .hero-top{margin-left:clamp(238px,22.5vw,352px);position:relative;z-index:3}
 /* H1 derrière la silhouette (z-index 1 < portrait 2) : il démarre juste à droite
@@ -309,13 +305,13 @@ h1 .line:nth-child(3)>span{animation-delay:.26s}
 @keyframes drip{0%{transform:scaleY(0);transform-origin:top}55%{transform:scaleY(1);transform-origin:top}56%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 @media(max-width:900px){.scroll-hint{display:none}}
 @media(max-width:900px){
-  /* mobile : silhouette détourée en haut à droite, badge + kicker en colonne
-     à gauche, titre en dessous — visage entier, aucun chevauchement */
+  /* mobile : silhouette détourée en haut à droite, kicker à gauche aligné
+     sur le haut du portrait, titre en dessous — visage entier, aucun chevauchement */
   .hero{--hero-photo-w:min(36vw,202px);min-height:0;padding:0 0 56px}
   .hero-photo{left:auto;right:6px;top:86px;bottom:auto;width:var(--hero-photo-w);
     transform:translate3d(calc(var(--px,0)*.6px),calc(var(--sy,0)*.3px),0)}
   .hero-inner{width:calc(100% - 32px);padding-top:0}
-  .hero-top{position:absolute;left:0;top:164px;margin-left:0;
+  .hero-top{position:absolute;left:0;top:96px;margin-left:0;
     width:calc(100vw - var(--hero-photo-w) - 58px)}
   .hero-bottom{margin-left:0}
   .kicker{font-size:.7rem;padding:9px 13px;border-radius:18px;line-height:1.5;align-items:flex-start}
@@ -327,8 +323,6 @@ h1 .line:nth-child(3)>span{animation-delay:.26s}
   h1 .outline{-webkit-text-stroke-width:2px}
   .hero-bottom{grid-template-columns:1fr;gap:40px;margin-top:14px}
   .hero-sub{padding-right:0}
-  .lang-badge{top:92px;left:16px;right:auto;font-size:.68rem;padding:9px 13px;border-radius:18px;
-    line-height:1.45;align-items:flex-start;width:calc(100vw - var(--hero-photo-w) - 58px)}
   .agent-zone{margin-top:6px}
 }
 
@@ -367,7 +361,7 @@ h2 .outline{-webkit-text-stroke-width:2px}
 .film-top .rec{color:var(--magenta-t);display:flex;gap:8px;align-items:center}
 .film-top .rec i{width:9px;height:9px;border-radius:50%;background:var(--magenta);animation:pulse 1.2s infinite}
 #timecode{color:var(--ink);font-weight:700}
-.film-head{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:20px 44px;align-items:end;margin-bottom:16px}
+.film-head{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:20px 44px;align-items:end;margin-bottom:44px}
 .film h2{margin:0;font-size:clamp(2rem,4vw,3.25rem)}
 .film-caption{color:var(--muted);font-size:clamp(1rem,1.55vw,1.18rem);max-width:52ch;min-height:3em;margin:0;font-weight:700;transition:opacity .28s ease,transform .28s ease}
 .film-caption.swap{opacity:0;transform:translateY(10px)}
@@ -445,7 +439,7 @@ h2 .outline{-webkit-text-stroke-width:2px}
   .film-sticky{padding:76px 0 8px;justify-content:flex-start}
   .film-top{font-size:.72rem;margin-bottom:2px}
   .film-top>span:nth-child(2){display:none}
-  .film-head{grid-template-columns:1fr;gap:5px;margin-bottom:10px}
+  .film-head{grid-template-columns:1fr;gap:5px;margin-bottom:32px}
   .film h2{font-size:1.45rem}
   .film-caption{min-height:0;font-size:.86rem;line-height:1.38}
   .flow{grid-template-columns:1fr 1fr;gap:8px;padding:14px 10px 10px;border-radius:22px}
@@ -481,7 +475,7 @@ h2 .outline{-webkit-text-stroke-width:2px}
 
 @media(min-width:761px) and (max-height:780px){
   .film-sticky{padding:64px 0 8px}
-  .film-head{margin-bottom:10px}
+  .film-head{margin-bottom:26px}
   .film h2{font-size:2rem}
   .film-caption{font-size:.98rem;min-height:0}
   .flow{padding:18px 22px 16px}
@@ -496,6 +490,8 @@ h2 .outline{-webkit-text-stroke-width:2px}
   .film-scrub{height:34px}
 }
 @media(max-width:760px) and (max-height:740px){
+  .film-sticky{padding-top:68px}
+  .film-head{margin-bottom:20px}
   .film-caption{min-height:0}
   .step p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
   .film-end p{display:none}
@@ -829,7 +825,6 @@ footer a:hover{color:var(--lime-t)}
   <div class="hero-photo">
     <img src="assets/asset-b31bbcca6b9e.webp" alt="Yves John, portrait tête et épaules détouré, moitié du visage dans l'ombre, chemise noire" width="1280" height="1692" fetchpriority="high" id="hero-img">
   </div>
-  <span class="lang-badge"><i aria-hidden="true"></i><span data-i18n="langBadge">Français et anglais couramment</span></span>
 
   <div class="hero-inner">
     <div class="hero-top">
@@ -853,7 +848,6 @@ footer a:hover{color:var(--lime-t)}
         <div class="hero-meta">
           <span><b>5</b><span data-i18n="metaDomains">domaines de valeur</span></span>
           <span><b>2019</b><span data-i18n="metaSince">freelance depuis</span></span>
-          <span><b>FR · EN</b><span data-i18n="metaLang">couramment</span></span>
         </div>
       </div>
       <div class="agent-zone">
@@ -1163,14 +1157,14 @@ footer a:hover{color:var(--lime-t)}
         <figure class="contact-photo">
           <img id="contact-img" src="assets/asset-c15dbf447a60.webp" width="1000" height="1778" loading="lazy" decoding="async"
                alt="Yves John assis jambes croisées dans un fauteuil noir, costume bleu nuit et chemise noire, en lumière naturelle">
-          <figcaption><b>Yves John</b><span data-i18n="contactPhotoCap">Full remote · français et anglais couramment</span></figcaption>
+          <figcaption><b>Yves John</b><span data-i18n="contactPhotoCap">Full remote</span></figcaption>
         </figure>
       </div>
     </div>
     <div class="contact-cards reveal">
         <div class="aside-card">
           <h3 data-i18n="aside1t">Réserver un appel</h3>
-          <p data-i18n="aside1p">Vous préférez en parler de vive voix ? Choisissez un créneau de 30 minutes, en français ou en anglais.</p>
+          <p data-i18n="aside1p">Vous préférez en parler de vive voix ? Choisissez un créneau de 30 minutes.</p>
           <div class="aside-links">
             <a class="btn btn-ghost magnetic" href="https://cal.com/yvesjohn/appel-decouverte" target="_blank" rel="noopener" data-i18n="aside1btn">Réserver un appel découverte →</a>
           </div>
@@ -1185,7 +1179,7 @@ footer a:hover{color:var(--lime-t)}
         </div>
         <div class="aside-card">
           <h3 data-i18n="aside3t">Full remote</h3>
-          <p style="margin:0" data-i18n="aside3p">Missions et projets à distance, en français et en anglais couramment.</p>
+          <p style="margin:0" data-i18n="aside3p">Missions et projets à distance.</p>
         </div>
     </div>
   </div>
@@ -1226,16 +1220,15 @@ function L(pair){ return pair[lang === "fr" ? 0 : 1]; }
 var T = {
 fr:{
   title:"Yves John — Automatisation IA, CRM & CMS",
-  desc:"Yves John — Spécialiste automatisation IA, CRM GoHighLevel, WordPress & Shopify, création motion design. Full remote, français et anglais couramment.",
+  desc:"Yves John — Spécialiste automatisation IA, CRM GoHighLevel, WordPress & Shopify, création motion design. Full remote.",
   navFilm:"Le film", navDomains:"Domaines", navCases:"Cas réels", navAgent:"L'agent", navCta:"Réserver un appel", navCtaShort:"Appel",
   nodeN8n:"workflow actif", nodeVapi:"appel IA",
-  langBadge:"Français et anglais couramment",
   kicker:"Full remote — missions & projets",
   h1a:"Vos leads", h1b:"se qualifient", h1c:"tout seuls.",
   heroSub:"Je suis <strong>Yves John</strong>. Je conçois des systèmes digitaux reliant <strong>acquisition, prospects et opérations</strong> pour limiter les tâches répétitives et fluidifier le parcours client — <strong>site WordPress ou boutique Shopify compris</strong>, reliés au reste du système.",
   heroRole:"// Spécialiste automatisation IA, CRM, CMS & motion design — depuis 2019",
   heroCta1:"Parlons de votre projet →", heroCta2:"Voir les cas réels",
-  metaDomains:"domaines de valeur", metaSince:"freelance depuis", metaLang:"couramment",
+  metaDomains:"domaines de valeur", metaSince:"freelance depuis",
   notifA:"Lead qualifié", notifAs:"relance programmée",
   notifB:"Appel pris par l'IA", notifBs:"résultat synchronisé au CRM",
   notifC:"Commande synchronisée", notifCs:"statut à jour, sans saisie",
@@ -1342,19 +1335,19 @@ fr:{
   bookingBtn:"Choisir un créneau →",
   bookingCta:"Réserver un appel découverte →",
   aside1t:"Réserver un appel",
-  aside1p:"Vous préférez en parler de vive voix ? Choisissez un créneau de 30 minutes, en français ou en anglais.",
+  aside1p:"Vous préférez en parler de vive voix ? Choisissez un créneau de 30 minutes.",
   aside1btn:"Réserver un appel découverte →",
   aside2p:"Les collaborations et le CV téléchargeable en PDF.",
   cvBtn:"Télécharger le CV (PDF)",
   aside3t:"Full remote",
-  aside3p:"Missions et projets à distance, en français et en anglais couramment.",
+  aside3p:"Missions et projets à distance.",
   footRole:"Spécialiste automatisation IA, CRM & CMS · Full remote",
   footBook:"Réserver un appel",
   footTop:"Retour au début ↑",
   lbNote:"Schéma du workflow, reconstitué à partir du système réel décrit dans le cas — ce n'est pas une capture d'écran de l'éditeur.",
   heroAlt:"Yves John, portrait tête et épaules détouré, moitié du visage dans l'ombre, chemise noire",
   contactAlt:"Yves John assis jambes croisées dans un fauteuil noir, costume bleu nuit et chemise noire, en lumière naturelle",
-  contactPhotoCap:"Full remote · français et anglais couramment",
+  contactPhotoCap:"Full remote",
   orbAria:"L'agent d'Yves John — cliquez pour lui parler",
   themeAria:"Basculer le mode clair / sombre"
 },
@@ -1363,13 +1356,12 @@ en:{
   desc:"Yves John — AI automation specialist, GoHighLevel CRM, WordPress & Shopify, motion design creation. Full remote.",
   navFilm:"The film", navDomains:"Domains", navCases:"Real cases", navAgent:"The agent", navCta:"Book a call", navCtaShort:"Call",
   nodeN8n:"workflow live", nodeVapi:"AI call",
-  langBadge:"Fluent in French and English",
   kicker:"Full remote — missions & projects",
   h1a:"Your leads", h1b:"qualify", h1c:"themselves.",
   heroSub:"I'm <strong>Yves John</strong>. I design digital systems connecting <strong>acquisition, prospects and operations</strong> to cut repetitive tasks and smooth the customer journey — <strong>WordPress site or Shopify store included</strong>, connected to the rest of the system.",
   heroRole:"// AI automation, CRM, CMS & motion design specialist — since 2019",
   heroCta1:"Let's talk about your project →", heroCta2:"See the real cases",
-  metaDomains:"value domains", metaSince:"freelance since", metaLang:"fluent",
+  metaDomains:"value domains", metaSince:"freelance since",
   notifA:"Lead qualified", notifAs:"follow-up scheduled",
   notifB:"Call handled by AI", notifBs:"result synced to the CRM",
   notifC:"Order synced", notifCs:"status up to date, zero typing",
@@ -1476,19 +1468,19 @@ en:{
   bookingBtn:"Pick a time slot →",
   bookingCta:"Book a discovery call →",
   aside1t:"Book a call",
-  aside1p:"Prefer talking it through? Pick a 30-minute slot, in French or English.",
+  aside1p:"Prefer talking it through? Pick a 30-minute slot.",
   aside1btn:"Book a discovery call →",
   aside2p:"Collaborations and the downloadable PDF CV.",
   cvBtn:"Download the CV (PDF)",
   aside3t:"Full remote",
-  aside3p:"Remote missions and projects, fluent in French and English.",
+  aside3p:"Remote missions and projects.",
   footRole:"AI automation, CRM & CMS specialist · Full remote",
   footBook:"Book a call",
   footTop:"Back to top ↑",
   lbNote:"Workflow diagram, rebuilt from the real system described in the case — this is not a screenshot of the editor.",
   heroAlt:"Yves John, cut-out head-and-shoulders portrait, half of his face in shadow, black shirt",
   contactAlt:"Yves John seated with legs crossed in a black armchair, midnight-blue suit and black shirt, in natural light",
-  contactPhotoCap:"Full remote · fluent in French and English",
+  contactPhotoCap:"Full remote",
   orbAria:"Yves John's agent — click to talk to it",
   themeAria:"Toggle light / dark mode"
 }};
