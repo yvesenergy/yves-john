@@ -197,27 +197,26 @@ html[data-theme="light"] .theme-btn .ico-moon{display:none}
 @keyframes floaty{0%,100%{translate:0 0}50%{translate:0 -14px}}
 .n1{top:15%;left:64.5%;animation:floaty 5s ease-in-out infinite}
 .n3{bottom:3.5%;left:56%;animation:floaty 5.6s ease-in-out 1s infinite}
-/* portrait tête et épaules : grande carte arrondie à gauche, fond anthracite assumé
-   comme un tirage studio — lisible et propre en thème clair comme sombre */
-.hero-photo{position:absolute;left:max(20px,calc(50% - 690px));top:50%;z-index:2;pointer-events:none;
-  width:clamp(300px,29vw,450px);aspect-ratio:4/5;border-radius:28px;
-  box-shadow:0 34px 80px var(--shadow),0 0 0 1px var(--line);
-  transform:translate3d(calc(var(--px,0)*1.3px),calc(-50% + var(--sy,0)*.55px),0) rotate(-1.2deg);will-change:transform}
-.hero-photo::before{content:"";position:absolute;inset:-8% -34% -4% -34%;z-index:-1;
-  background:radial-gradient(ellipse 62% 46% at 50% 40%,rgba(57,230,255,.2),transparent 68%),
+/* portrait tête et épaules détouré, fond transparent : la silhouette se fond
+   directement dans le décor du hero, devant le H1, comme l'ancien plein pied.
+   Le bas du buste se dissout dans le fond (fondu intégré à l'image). */
+.hero-photo{position:absolute;left:max(0px,calc(50% - 720px));bottom:0;z-index:2;pointer-events:none;
+  width:clamp(360px,34vw,540px);
+  transform:translate3d(calc(var(--px,0)*1.3px),calc(var(--sy,0)*.55px),0);will-change:transform}
+.hero-photo::before{content:"";position:absolute;inset:-6% -32% 0 -32%;z-index:-1;
+  background:radial-gradient(ellipse 62% 46% at 50% 38%,rgba(57,230,255,.2),transparent 68%),
              radial-gradient(ellipse 54% 34% at 66% 80%,rgba(200,255,61,.14),transparent 70%)}
-.hero-photo::after{content:"";position:absolute;inset:0;border-radius:inherit;z-index:1;
-  background:linear-gradient(180deg,transparent 62%,rgba(0,0,0,.32));
-  box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
-.hero-photo img{width:100%;height:100%;display:block;object-fit:cover;object-position:50% 30%;
-  border-radius:inherit}
+.hero-photo img{width:100%;height:auto;display:block;
+  filter:drop-shadow(0 22px 40px var(--shadow)) drop-shadow(0 0 30px rgba(57,230,255,.16))}
 .lang-badge{position:absolute;top:96px;right:28px;z-index:6;display:inline-flex;align-items:center;gap:9px;
   border:1px solid var(--line);border-radius:999px;padding:9px 16px;background:var(--glass2);backdrop-filter:blur(8px);
   font-family:"JetBrains Mono",monospace;font-size:.8rem;font-weight:600;color:var(--muted)}
 .lang-badge i{width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan);flex:none}
 .hero-inner{position:relative;width:min(1380px,100% - 40px);margin-inline:auto}
 .hero-top{margin-left:clamp(335px,31.5vw,495px);position:relative;z-index:3}
-.h1-wrap{position:relative;z-index:1;margin-top:14px;margin-left:clamp(335px,31.5vw,495px)}
+/* H1 derrière la silhouette (z-index 1 < portrait 2) : il démarre juste à droite
+   du visage, l'épaule passe devant le début des lignes sans masquer de lettre */
+.h1-wrap{position:relative;z-index:1;margin-top:14px;margin-left:clamp(290px,25vw,420px)}
 .h1-wrap h1{position:relative;
   transform:translate3d(calc(var(--px,0)*-.9px),calc(var(--sy,0)*-.45px),0);will-change:transform}
 h1 .line:nth-child(2){padding-left:.18em}
@@ -302,25 +301,25 @@ h1 .line:nth-child(3)>span{animation-delay:.26s}
 .notif-b{bottom:30%;left:-20%}
 .notif-c{bottom:-4%;right:-10%}
 @media(max-width:900px){.notif-b{left:0}.notif-a{right:0}.notif-c{right:0}}
-.scroll-hint{position:absolute;bottom:10px;left:max(20px,calc(50% - 690px));
-  width:clamp(300px,29vw,450px);z-index:3;color:var(--dim);
-  font-family:"JetBrains Mono",monospace;font-size:.76rem;letter-spacing:.18em;text-align:center}
-.scroll-hint::after{content:"";display:block;width:1px;height:38px;margin:8px auto 0;
+.scroll-hint{position:absolute;bottom:10px;right:28px;
+  z-index:3;color:var(--dim);
+  font-family:"JetBrains Mono",monospace;font-size:.76rem;letter-spacing:.18em;text-align:right}
+.scroll-hint::after{content:"";display:block;width:1px;height:38px;margin:8px 0 0 auto;
   background:linear-gradient(var(--lime-t),transparent);animation:drip 1.8s ease-in-out infinite}
 @keyframes drip{0%{transform:scaleY(0);transform-origin:top}55%{transform:scaleY(1);transform-origin:top}56%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 @media(max-width:900px){.scroll-hint{display:none}}
 @media(max-width:900px){
-  /* mobile : portrait en haut à droite, badge + kicker en colonne à gauche,
-     titre en dessous — visage entier, aucun chevauchement */
-  .hero{--hero-card-w:min(44vw,264px);min-height:0;padding:0 0 56px}
-  .hero-photo{left:auto;right:16px;top:92px;width:var(--hero-card-w);border-radius:22px;
-    transform:translate3d(calc(var(--px,0)*.6px),calc(var(--sy,0)*.3px),0) rotate(-1.2deg)}
+  /* mobile : silhouette détourée en haut à droite, badge + kicker en colonne
+     à gauche, titre en dessous — visage entier, aucun chevauchement */
+  .hero{--hero-photo-w:min(48vw,280px);min-height:0;padding:0 0 56px}
+  .hero-photo{left:auto;right:6px;top:86px;bottom:auto;width:var(--hero-photo-w);
+    transform:translate3d(calc(var(--px,0)*.6px),calc(var(--sy,0)*.3px),0)}
   .hero-inner{width:calc(100% - 32px);padding-top:0}
   .hero-top{position:absolute;left:0;top:164px;margin-left:0;
-    width:calc(100vw - var(--hero-card-w) - 64px)}
+    width:calc(100vw - var(--hero-photo-w) - 58px)}
   .hero-bottom{margin-left:0}
   .kicker{font-size:.7rem;padding:9px 13px;border-radius:18px;line-height:1.5;align-items:flex-start}
-  .h1-wrap{margin-left:0;margin-top:calc(var(--hero-card-w)*1.25 + 122px)}
+  .h1-wrap{margin-left:0;margin-top:calc(var(--hero-photo-w)*1.322 + 122px)}
   h1{font-size:clamp(1.9rem,8.6vw,4.8rem)}
   h1 .line:nth-child(1){padding-left:0}
   h1 .line:nth-child(2){padding-left:.32em}
@@ -329,7 +328,7 @@ h1 .line:nth-child(3)>span{animation-delay:.26s}
   .hero-bottom{grid-template-columns:1fr;gap:40px;margin-top:14px}
   .hero-sub{padding-right:0}
   .lang-badge{top:92px;left:16px;right:auto;font-size:.68rem;padding:9px 13px;border-radius:18px;
-    line-height:1.45;align-items:flex-start;width:calc(100vw - var(--hero-card-w) - 64px)}
+    line-height:1.45;align-items:flex-start;width:calc(100vw - var(--hero-photo-w) - 58px)}
   .agent-zone{margin-top:6px}
 }
 
@@ -769,7 +768,7 @@ footer a:hover{color:var(--lime-t)}
   <div class="node n3" data-depth="-14" aria-hidden="true"><span class="mono-badge" style="background:#111827">VAPI</span>VAPI <small data-i18n="nodeVapi">appel IA</small></div>
 
   <div class="hero-photo">
-    <img src="assets/asset-8e40487bf169.jpg" alt="Yves John, portrait tête et épaules, moitié du visage dans l'ombre, chemise noire sur fond anthracite" width="2816" height="3520" fetchpriority="high" id="hero-img">
+    <img src="assets/asset-b31bbcca6b9e.webp" alt="Yves John, portrait tête et épaules détouré, moitié du visage dans l'ombre, chemise noire" width="1280" height="1692" fetchpriority="high" id="hero-img">
   </div>
   <span class="lang-badge"><i aria-hidden="true"></i><span data-i18n="langBadge">Français et anglais couramment</span></span>
 
@@ -1076,14 +1075,15 @@ footer a:hover{color:var(--lime-t)}
             <textarea id="in-msg" name="message" required></textarea>
             <span class="err" data-i18n="formMsgErr">Décrivez en quelques mots le processus ou le projet.</span>
           </div>
-          <p class="form-note"><span data-i18n="formNote">L'envoi ouvre votre application mail, message pré-rempli, étiqueté</span><span class="subject-chip" data-i18n="mailSubject">formulaire conversion portfolio</span></p>
+          <p class="form-note"><span data-i18n="formNote">Votre message se prépare ici, étiqueté</span><span class="subject-chip" data-i18n="mailSubject">formulaire conversion portfolio</span></p>
           <button class="btn btn-lime" type="submit" id="form-submit" data-i18n="formSubmit">Préparer mon message →</button>
           <div class="confirm" id="form-confirm" role="status">
             <h3 data-i18n="confirmTitle">Votre message est prêt</h3>
-            <p data-i18n="confirmLead">Vérifiez le récapitulatif, puis ouvrez votre application mail : tout est pré-rempli, il ne reste qu'à envoyer.</p>
+            <p data-i18n="confirmLead">Copiez votre message et collez-le dans la réservation d'appel, ou réservez directement un créneau : on en parle de vive voix.</p>
             <dl id="confirm-dl"></dl>
             <div class="confirm-actions">
-              <a class="btn btn-lime" id="confirm-mailto" href="#" data-i18n="confirmSend">Ouvrir mon application mail →</a>
+              <button class="btn btn-lime" type="button" id="confirm-copy" data-i18n="confirmSend">Copier mon message</button>
+              <a class="btn btn-ghost" href="https://cal.com/yvesjohn/appel-decouverte" target="_blank" rel="noopener" data-i18n="confirmBook">Réserver un appel →</a>
               <button class="btn btn-ghost" type="button" id="confirm-edit" data-i18n="confirmEdit">Modifier</button>
             </div>
           </div>
@@ -1254,11 +1254,12 @@ fr:{
   formType:"Type de projet", typeAuto:"Automatisation IA", typeAcq:"Acquisition & conversion", typeMotion:"Création motion design", typeOther:"Autre / je ne sais pas encore",
   formMsg:"Votre message", formMsgErr:"Décrivez en quelques mots le processus ou le projet.",
   mailSubject:"formulaire conversion portfolio",
-  formNote:"L'envoi ouvre votre application mail, message pré-rempli, étiqueté",
+  formNote:"Votre message se prépare ici, étiqueté",
   formSubmit:"Préparer mon message →",
   confirmTitle:"Votre message est prêt",
-  confirmLead:"Vérifiez le récapitulatif, puis ouvrez votre application mail : tout est pré-rempli, il ne reste qu'à envoyer.",
-  confirmSend:"Ouvrir mon application mail →", confirmEdit:"Modifier",
+  confirmLead:"Copiez votre message et collez-le dans la réservation d'appel, ou réservez directement un créneau : on en parle de vive voix.",
+  confirmSend:"Copier mon message", confirmCopied:"Message copié ✓",
+  confirmBook:"Réserver un appel →", confirmEdit:"Modifier",
   confirmSubject:"Objet", confirmTo:"Destinataire",
   mailBodyLabels:{name:"Nom",email:"Email",type:"Type de projet",msg:"Message"},
   bookingTitle:"Réserver un appel découverte (30 min, Google Meet)",
@@ -1276,7 +1277,7 @@ fr:{
   footBook:"Réserver un appel",
   footTop:"Retour au début ↑",
   lbNote:"Schéma du workflow, reconstitué à partir du système réel décrit dans le cas — ce n'est pas une capture d'écran de l'éditeur.",
-  heroAlt:"Yves John, portrait tête et épaules, moitié du visage dans l'ombre, chemise noire sur fond anthracite",
+  heroAlt:"Yves John, portrait tête et épaules détouré, moitié du visage dans l'ombre, chemise noire",
   contactAlt:"Yves John assis jambes croisées dans un fauteuil noir, costume bleu nuit et chemise noire, en lumière naturelle",
   contactPhotoCap:"Full remote · français et anglais couramment",
   orbAria:"L'agent d'Yves John — cliquez pour lui parler",
@@ -1382,11 +1383,12 @@ en:{
   formType:"Project type", typeAuto:"AI automation", typeAcq:"Acquisition & conversion", typeMotion:"Motion design creation", typeOther:"Other / not sure yet",
   formMsg:"Your message", formMsgErr:"Describe the process or project in a few words.",
   mailSubject:"portfolio conversion form",
-  formNote:"Sending opens your mail app, message pre-filled and labeled",
+  formNote:"Your message is prepared here, labeled",
   formSubmit:"Prepare my message →",
   confirmTitle:"Your message is ready",
-  confirmLead:"Check the summary, then open your mail app: everything is pre-filled, you just hit send.",
-  confirmSend:"Open my mail app →", confirmEdit:"Edit",
+  confirmLead:"Copy your message and paste it into the call booking, or book a slot directly: we will talk it through live.",
+  confirmSend:"Copy my message", confirmCopied:"Message copied ✓",
+  confirmBook:"Book a call →", confirmEdit:"Edit",
   confirmSubject:"Subject", confirmTo:"To",
   mailBodyLabels:{name:"Name",email:"Email",type:"Project type",msg:"Message"},
   bookingTitle:"Book a discovery call (30 min, Google Meet)",
@@ -1404,7 +1406,7 @@ en:{
   footBook:"Book a call",
   footTop:"Back to top ↑",
   lbNote:"Workflow diagram, rebuilt from the real system described in the case — this is not a screenshot of the editor.",
-  heroAlt:"Yves John, head-and-shoulders portrait, half of his face in shadow, black shirt on a charcoal background",
+  heroAlt:"Yves John, cut-out head-and-shoulders portrait, half of his face in shadow, black shirt",
   contactAlt:"Yves John seated with legs crossed in a black armchair, midnight-blue suit and black shirt, in natural light",
   contactPhotoCap:"Full remote · fluent in French and English",
   orbAria:"Yves John's agent — click to talk to it",
@@ -1940,10 +1942,11 @@ function renderChat(){
 }
 renderChat();
 
-/* ---------- formulaire de contact → mailto étiqueté ---------- */
+/* ---------- formulaire de contact : message préparé à copier, aucun email exposé ---------- */
 function mailSubject(){ return t("mailSubject"); }
 var form = document.getElementById("contact-form");
 var confirmBox = document.getElementById("form-confirm");
+var preparedMessage = "";
 form.addEventListener("submit", function(e){
   e.preventDefault();
   var name = document.getElementById("in-name").value.trim();
@@ -1970,9 +1973,9 @@ form.addEventListener("submit", function(e){
              lb.email + " : " + email + "\n" +
              lb.type + " : " + type + "\n\n" +
              lb.msg + " :\n" + msg;
-  document.getElementById("confirm-mailto").href =
-    "mailto:yvesenergy@gmail.com?subject=" + encodeURIComponent(mailSubject()) +
-    "&body=" + encodeURIComponent(body);
+  preparedMessage = mailSubject() + "\n\n" + body;
+  var copyBtn = document.getElementById("confirm-copy");
+  copyBtn.textContent = t("confirmSend");
   document.getElementById("confirm-dl").innerHTML =
     "<div><dt>"+esc(t("confirmSubject"))+"</dt><dd>"+esc(mailSubject())+"</dd></div>" +
     "<div><dt>"+esc(lb.name)+"</dt><dd>"+esc(name)+"</dd></div>" +
@@ -1981,7 +1984,26 @@ form.addEventListener("submit", function(e){
     "<div><dt>"+esc(lb.msg)+"</dt><dd>"+esc(msg)+"</dd></div>";
   confirmBox.classList.add("show");
   confirmBox.scrollIntoView({behavior: reduced ? "auto" : "smooth", block:"nearest"});
-  document.getElementById("confirm-mailto").focus({preventScroll:true});
+  document.getElementById("confirm-copy").focus({preventScroll:true});
+});
+document.getElementById("confirm-copy").addEventListener("click", function(){
+  var btn = this;
+  function done(){ btn.textContent = t("confirmCopied"); }
+  function fallback(){
+    var ta = document.createElement("textarea");
+    ta.value = preparedMessage;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand("copy"); done(); }catch(e){}
+    document.body.removeChild(ta);
+  }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(preparedMessage).then(done, fallback);
+  }else{
+    fallback();
+  }
 });
 document.getElementById("confirm-edit").addEventListener("click", function(){
   confirmBox.classList.remove("show");
