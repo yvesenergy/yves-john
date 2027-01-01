@@ -200,8 +200,8 @@ html[data-theme="light"] .theme-btn .ico-moon{display:none}
 /* portrait tête et épaules détouré, fond transparent : la silhouette se fond
    directement dans le décor du hero, devant le H1, comme l'ancien plein pied.
    Le bas du buste se dissout dans le fond (fondu intégré à l'image). */
-.hero-photo{position:absolute;left:max(0px,calc(50% - 720px));bottom:0;z-index:2;pointer-events:none;
-  width:clamp(360px,34vw,540px);
+.hero-photo{position:absolute;left:max(0px,calc(50% - 668px));bottom:7.5%;z-index:2;pointer-events:none;
+  width:clamp(252px,23.8vw,378px);
   transform:translate3d(calc(var(--px,0)*1.3px),calc(var(--sy,0)*.55px),0);will-change:transform}
 .hero-photo::before{content:"";position:absolute;inset:-6% -32% 0 -32%;z-index:-1;
   background:radial-gradient(ellipse 62% 46% at 50% 38%,rgba(57,230,255,.2),transparent 68%),
@@ -213,15 +213,15 @@ html[data-theme="light"] .theme-btn .ico-moon{display:none}
   font-family:"JetBrains Mono",monospace;font-size:.8rem;font-weight:600;color:var(--muted)}
 .lang-badge i{width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan);flex:none}
 .hero-inner{position:relative;width:min(1380px,100% - 40px);margin-inline:auto}
-.hero-top{margin-left:clamp(335px,31.5vw,495px);position:relative;z-index:3}
+.hero-top{margin-left:clamp(238px,22.5vw,352px);position:relative;z-index:3}
 /* H1 derrière la silhouette (z-index 1 < portrait 2) : il démarre juste à droite
    du visage, l'épaule passe devant le début des lignes sans masquer de lettre */
-.h1-wrap{position:relative;z-index:1;margin-top:14px;margin-left:clamp(290px,25vw,420px)}
+.h1-wrap{position:relative;z-index:1;margin-top:14px;margin-left:clamp(205px,17.8vw,298px)}
 .h1-wrap h1{position:relative;
   transform:translate3d(calc(var(--px,0)*-.9px),calc(var(--sy,0)*-.45px),0);will-change:transform}
 h1 .line:nth-child(2){padding-left:.18em}
 h1 .line:nth-child(3){padding-left:.42em}
-.hero-bottom{position:relative;z-index:3;margin-left:clamp(335px,31.5vw,495px);display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:28px;align-items:start;margin-top:10px}
+.hero-bottom{position:relative;z-index:3;margin-left:clamp(238px,22.5vw,352px);display:grid;grid-template-columns:minmax(0,1fr) 264px;gap:28px;align-items:start;margin-top:10px}
 @media(max-width:900px){.node{display:none}}
 @media(max-width:1100px){.hero-bottom{grid-template-columns:minmax(0,1fr) 232px;gap:22px}}
 .kicker{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:999px;
@@ -254,7 +254,7 @@ h1 .line:nth-child(3)>span{animation-delay:.26s}
 
 /* agent orb */
 .agent-zone{position:relative;display:flex;flex-direction:column;align-items:center;gap:14px}
-.orb-wrap{position:relative;width:min(208px,64vw);aspect-ratio:1}
+.orb-wrap{position:relative;width:min(192px,64vw);aspect-ratio:1}
 .ring{position:absolute;inset:-7%;border-radius:50%;border:1px dashed rgba(57,230,255,.5);animation:spin 26s linear infinite}
 .ring2{inset:-16%;border-color:rgba(160,220,40,.4);animation-duration:44s;animation-direction:reverse}
 .ring i{position:absolute;top:-5px;left:50%;width:10px;height:10px;border-radius:50%;background:var(--cyan);box-shadow:0 0 16px var(--cyan)}
@@ -311,7 +311,7 @@ h1 .line:nth-child(3)>span{animation-delay:.26s}
 @media(max-width:900px){
   /* mobile : silhouette détourée en haut à droite, badge + kicker en colonne
      à gauche, titre en dessous — visage entier, aucun chevauchement */
-  .hero{--hero-photo-w:min(48vw,280px);min-height:0;padding:0 0 56px}
+  .hero{--hero-photo-w:min(36vw,202px);min-height:0;padding:0 0 56px}
   .hero-photo{left:auto;right:6px;top:86px;bottom:auto;width:var(--hero-photo-w);
     transform:translate3d(calc(var(--px,0)*.6px),calc(var(--sy,0)*.3px),0)}
   .hero-inner{width:calc(100% - 32px);padding-top:0}
@@ -359,38 +359,65 @@ h2 .outline{-webkit-text-stroke-width:2px}
 .noscript-note{border:1px dashed var(--line);border-radius:18px;padding:20px 22px;color:var(--muted);font-weight:700;background:var(--glass)}
 .noscript-note a{color:var(--cyan-t);font-weight:900}
 
-/* ---------- FILM ---------- */
-.film{height:440vh;background:linear-gradient(180deg,var(--bg),var(--film-bg1) 22%,var(--film-bg1) 80%,var(--bg))}
-.film-sticky{position:sticky;top:0;height:100svh;height:100dvh;display:flex;flex-direction:column;justify-content:center;overflow:hidden;padding:78px 0 30px}
+/* ---------- FILM : le workflow se construit, scène courte ---------- */
+.film{height:250vh;background:linear-gradient(180deg,var(--bg),var(--film-bg1) 22%,var(--film-bg1) 80%,var(--bg))}
+.film-sticky{position:sticky;top:0;height:100svh;height:100dvh;display:flex;flex-direction:column;justify-content:center;overflow:hidden;padding:72px 0 14px}
 .film-top{display:flex;justify-content:space-between;align-items:center;gap:16px;font-family:"JetBrains Mono",monospace;
-  font-size:.82rem;color:var(--dim);letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
+  font-size:.82rem;color:var(--dim);letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}
 .film-top .rec{color:var(--magenta-t);display:flex;gap:8px;align-items:center}
 .film-top .rec i{width:9px;height:9px;border-radius:50%;background:var(--magenta);animation:pulse 1.2s infinite}
 #timecode{color:var(--ink);font-weight:700}
-.film h2{margin:6px 0 10px}
-.film-caption{color:var(--muted);font-size:clamp(1.02rem,1.8vw,1.28rem);max-width:58ch;min-height:3.4em;margin:0 0 30px;font-weight:700;transition:opacity .28s ease,transform .28s ease}
+.film-head{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:20px 44px;align-items:end;margin-bottom:16px}
+.film h2{margin:0;font-size:clamp(2rem,4vw,3.25rem)}
+.film-caption{color:var(--muted);font-size:clamp(1rem,1.55vw,1.18rem);max-width:52ch;min-height:3em;margin:0;font-weight:700;transition:opacity .28s ease,transform .28s ease}
 .film-caption.swap{opacity:0;transform:translateY(10px)}
 .film-caption b{color:var(--ink)}
-.flow{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.flow-line{position:absolute;top:44px;left:6%;right:6%;height:3px;background:var(--line);border-radius:99px;overflow:hidden}
+/* tableau d'éditeur : les nœuds arrivent, les connecteurs se tracent,
+   un paquet de données circule au rythme du scroll */
+.flow{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;
+  border:1px solid var(--line);border-radius:28px;padding:26px 26px 22px;background:var(--glass);
+  background-image:radial-gradient(var(--grid-line) 1.4px,transparent 1.4px);background-size:26px 26px}
+.flow-line{position:absolute;top:64px;left:12.5%;right:12.5%;height:3px;background:var(--line);border-radius:99px}
 .flow-fill{height:100%;width:0;background:linear-gradient(90deg,var(--lime),var(--cyan),var(--magenta));border-radius:99px;
   box-shadow:0 0 18px rgba(57,230,255,.7)}
-.step{position:relative;text-align:center;padding:0 6px;opacity:.62;transform:translateY(18px) scale(.95);
-  transition:opacity .55s,transform .55s cubic-bezier(.16,1,.3,1)}
-.step.on{opacity:.88;transform:none}
-.step.current{opacity:1;transform:translateY(-6px) scale(1.035)}
+.flow-packet{position:absolute;top:64px;left:calc(12.5% + var(--p,0)*75%);width:15px;height:15px;border-radius:50%;
+  transform:translate(-50%,-50%);background:var(--ink);border:3px solid var(--bg);
+  box-shadow:0 0 0 2px var(--cyan),0 0 22px rgba(57,230,255,.85);z-index:3;pointer-events:none}
+.step{position:relative;text-align:center;padding:0 4px;opacity:.58;transform:translateY(22px) scale(.96);
+  filter:saturate(.35);transition:opacity .5s,transform .55s cubic-bezier(.16,1,.3,1),filter .5s}
+.step.on{opacity:.92;transform:none;filter:none}
+.step.current{opacity:1;transform:translateY(-6px) scale(1.03)}
+.step-ico{width:76px;height:76px;margin:0 auto 11px;border-radius:28px;display:grid;place-items:center;
+  background:var(--panel);border:1.5px dashed var(--line);position:relative;z-index:2;transition:.5s}
+.step.on .step-ico{border-style:solid;border-color:currentColor;box-shadow:0 0 0 6px var(--glass),0 18px 50px var(--shadow)}
 .step.current .step-ico{box-shadow:0 0 0 7px var(--glass),0 22px 56px var(--shadow),0 0 34px -4px currentColor}
-.step-ico{width:88px;height:88px;margin:0 auto 18px;border-radius:28px;display:grid;place-items:center;
-  background:var(--panel);border:1px solid var(--line);position:relative;z-index:2;transition:.5s}
-.step.on .step-ico{border-color:currentColor;box-shadow:0 0 0 6px var(--glass),0 18px 50px var(--shadow)}
-.step-ico svg{width:38px;height:38px}
-.step:nth-child(2){color:var(--lime-t)}.step:nth-child(3){color:var(--cyan-t)}
-.step:nth-child(4){color:var(--violet-t)}.step:nth-child(5){color:var(--magenta-t)}
-.step h3{font-size:1.25rem;color:var(--ink);margin-bottom:8px}
-.step p{color:var(--muted);font-size:.94rem;margin:0;font-weight:700}
-.step .step-tools{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;margin-top:14px}
-.film-controls{margin-top:36px}
-.film-scrub{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;cursor:pointer;display:block;margin:0}
+.step-ico svg{width:34px;height:34px}
+.step-check{position:absolute;top:-9px;right:-9px;width:26px;height:26px;border-radius:50%;background:var(--lime);
+  color:#0d1403;display:grid;place-items:center;font-size:.85rem;font-weight:900;
+  opacity:0;transform:scale(.4);transition:.4s cubic-bezier(.16,1,.3,1)}
+.step.done .step-check{opacity:1;transform:scale(1)}
+.step:nth-child(3){color:var(--lime-t)}.step:nth-child(4){color:var(--cyan-t)}
+.step:nth-child(5){color:var(--violet-t)}.step:nth-child(6){color:var(--magenta-t)}
+.step-num{font-family:"JetBrains Mono",monospace;font-size:.74rem;letter-spacing:.16em;color:var(--dim);display:block;margin-bottom:5px}
+.step.current .step-num{color:currentColor}
+.step h3{font-size:1.22rem;color:var(--ink);margin-bottom:7px}
+.step p{color:var(--muted);font-size:.93rem;margin:0;font-weight:700}
+.step .step-tools{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;margin-top:11px}
+.step-status{display:inline-flex;align-items:center;gap:7px;margin-top:11px;border:1px solid var(--line);
+  border-radius:999px;padding:5px 12px;font-family:"JetBrains Mono",monospace;font-size:.7rem;
+  letter-spacing:.08em;color:var(--dim);background:var(--glass2);white-space:nowrap}
+.step-status i{width:7px;height:7px;border-radius:50%;background:var(--dim);flex:none}
+.step.current .step-status{color:var(--ink);border-color:currentColor}
+.step.current .step-status i{background:currentColor;animation:pulse 1.1s infinite}
+.step.done .step-status{color:var(--lime-t)}
+.step.done .step-status i{background:var(--lime)}
+.film-end{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:14px;
+  opacity:0;transform:translateY(12px);visibility:hidden;transition:.5s cubic-bezier(.16,1,.3,1)}
+.film-end.show{opacity:1;transform:none;visibility:visible}
+.film-end p{margin:0;color:var(--muted);font-weight:800}
+.film-end .btn{padding:11px 22px;min-height:48px}
+.film-controls{margin-top:8px}
+.film-scrub{-webkit-appearance:none;appearance:none;width:100%;height:38px;background:transparent;cursor:pointer;display:block;margin:0}
 .film-scrub::-webkit-slider-runnable-track{height:5px;border-radius:99px;
   background:linear-gradient(90deg,var(--lime),var(--cyan),var(--magenta)) 0/var(--fill,0%) 100% no-repeat,var(--line)}
 .film-scrub::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;margin-top:-9.5px;
@@ -398,7 +425,7 @@ h2 .outline{-webkit-text-stroke-width:2px}
 .film-scrub::-moz-range-track{height:5px;border-radius:99px;background:var(--line)}
 .film-scrub::-moz-range-progress{height:5px;border-radius:99px;background:linear-gradient(90deg,var(--lime),var(--cyan),var(--magenta))}
 .film-scrub::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--ink);border:3px solid var(--bg);box-shadow:0 0 0 2px var(--cyan)}
-.film-nav{display:flex;align-items:center;gap:14px;margin-top:10px}
+.film-nav{display:flex;align-items:center;gap:14px;margin-top:6px}
 .film-btn{flex:none;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--glass);
   color:var(--ink);font-size:1.15rem;display:grid;place-items:center;transition:.25s;padding:0}
 .film-btn:hover:not(:disabled){border-color:var(--cyan-t);box-shadow:0 0 22px rgba(57,230,255,.3)}
@@ -414,32 +441,64 @@ h2 .outline{-webkit-text-stroke-width:2px}
 .film-step.active b{color:var(--lime-t)}
 .film-hint{font-family:"JetBrains Mono",monospace;font-size:.72rem;letter-spacing:.14em;color:var(--dim);text-transform:uppercase;white-space:nowrap}
 @media(max-width:760px){
-  .film{height:400vh}
-  .film-sticky{padding:64px 0 8px;justify-content:flex-start}
+  .film{height:250vh}
+  .film-sticky{padding:76px 0 8px;justify-content:flex-start}
   .film-top{font-size:.72rem;margin-bottom:2px}
   .film-top>span:nth-child(2){display:none}
-  .flow{grid-template-columns:1fr 1fr;gap:10px 12px}
-  .flow-line{display:none}
-  .step-ico{width:44px;height:44px;border-radius:15px;margin-bottom:6px}
-  .step-ico svg{width:23px;height:23px}
-  .step h3{font-size:.95rem;margin-bottom:4px}
-  .step p{font-size:.78rem;line-height:1.35}
-  .step .step-tools{margin-top:6px;gap:5px}
+  .film-head{grid-template-columns:1fr;gap:5px;margin-bottom:10px}
+  .film h2{font-size:1.45rem}
+  .film-caption{min-height:0;font-size:.86rem;line-height:1.38}
+  .flow{grid-template-columns:1fr 1fr;gap:8px;padding:14px 10px 10px;border-radius:22px}
+  .flow-line{top:10px;left:16px;right:16px;height:3px}
+  .flow-packet{top:10px;left:calc(16px + var(--p,0)*(100% - 32px));width:12px;height:12px}
+  .step{transform:translateY(14px) scale(.97)}
+  .step.current{transform:translateY(-3px) scale(1.02)}
+  .step-ico{width:38px;height:38px;border-radius:13px;margin-bottom:5px}
+  .step-ico svg{width:24px;height:24px}
+  .step-check{width:20px;height:20px;font-size:.68rem;top:-7px;right:-7px}
+  .step-num{font-size:.66rem;margin-bottom:3px}
+  .step h3{font-size:.97rem;margin-bottom:4px}
+  .step p{font-size:.74rem;line-height:1.3}
+  .step .step-tools{display:none}
   .step .logo-tile.sm{font-size:.62rem;padding:3px 7px 3px 5px}
   .step .logo-tile.sm img,.step .logo-tile.sm .mono-badge{width:14px;height:14px}
-  .film-caption{min-height:3.1em;margin-bottom:10px;font-size:.9rem;line-height:1.4}
-  .film h2{font-size:1.7rem;margin:2px 0 6px}
+  .step-status{margin-top:7px;font-size:.62rem;padding:4px 9px}
+  .film-end{margin-top:8px;gap:10px;flex-wrap:nowrap}
+  .film-end p{display:none}
+  .film-end .btn{padding:9px 18px;min-height:44px;font-size:.9rem;white-space:nowrap;margin-inline:auto}
   .film-controls{margin-top:4px}
-  .film-nav{margin-top:2px;flex-wrap:wrap;row-gap:6px}
-  .film-steps{order:4;flex-basis:100%}
+  .film-scrub{height:32px}
+  .film-nav{margin-top:2px;flex-wrap:nowrap;gap:8px}
+  .film-steps{order:2;flex:1;gap:6px}
   #film-prev{order:1}
-  .film-hint{order:2}
   #film-next{order:3}
-  .film-step{min-height:52px;padding-top:7px}
-  .film-step b{font-size:.76rem}
-  .film-step span{white-space:normal;font-size:.7rem;line-height:1.2}
-  .film-hint{display:block;flex:1;text-align:center;font-size:.64rem}
+  .film-hint{display:none}
+  .film-step{min-height:44px;padding-top:5px}
+  .film-step b{font-size:.72rem}
+  .film-step span{white-space:normal;font-size:.6rem;line-height:1.15}
   .film-btn{width:44px;height:44px}
+}
+
+@media(min-width:761px) and (max-height:780px){
+  .film-sticky{padding:64px 0 8px}
+  .film-head{margin-bottom:10px}
+  .film h2{font-size:2rem}
+  .film-caption{font-size:.98rem;min-height:0}
+  .flow{padding:18px 22px 16px}
+  .flow-line,.flow-packet{top:47px}
+  .step-ico{width:58px;height:58px;border-radius:20px;margin-bottom:8px}
+  .step-ico svg{width:27px;height:27px}
+  .step h3{font-size:1.05rem}
+  .step p{font-size:.86rem}
+  .step .step-tools,.step-status{margin-top:8px}
+  .film-end{margin-top:10px}
+  .film-controls{margin-top:4px}
+  .film-scrub{height:34px}
+}
+@media(max-width:760px) and (max-height:740px){
+  .film-caption{min-height:0}
+  .step p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .film-end p{display:none}
 }
 
 /* ---------- intro vidéo FR vertical / EN horizontal ---------- */
@@ -716,7 +775,7 @@ footer a:hover{color:var(--lime-t)}
   #glow{display:none}
   .film{height:auto}
   .film-sticky{position:static;height:auto;padding:90px 0}
-  .step{opacity:1;transform:none}
+  .step{opacity:1;transform:none;filter:none}
   .film-controls{display:none}
   .flow-canvas .wire-flow{animation:none}
 }
@@ -873,34 +932,45 @@ footer a:hover{color:var(--lime-t)}
         <span data-i18n="filmTopMid">Lead → Rendez-vous</span>
         <span id="timecode">00:00:00:00</span>
       </div>
-      <h2 data-i18n-html="filmTitle">Le scroll <span class="grad">assemble</span><br>le système.</h2>
-      <p class="film-caption" id="film-caption"></p>
-      <div class="flow">
+      <div class="film-head">
+        <h2 data-i18n-html="filmTitle">Le scroll <span class="grad">assemble</span><br>le système.</h2>
+        <p class="film-caption" id="film-caption"></p>
+      </div>
+      <div class="flow" id="flow-board">
         <div class="flow-line" aria-hidden="true"><div class="flow-fill" id="flow-fill"></div></div>
+        <div class="flow-packet" aria-hidden="true"></div>
         <article class="step" data-step="0">
-          <div class="step-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg></div>
-          <h3 data-i18n="step1t">Un lead entre</h3>
+          <div class="step-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg><span class="step-check" aria-hidden="true">✓</span></div>
+          <span class="step-num">01 / 04</span><h3 data-i18n="step1t">Un lead entre</h3>
           <p data-i18n="step1p">Formulaire, tunnel, publicité : le contact arrive, quelle que soit l'heure.</p>
           <div class="step-tools" data-tools="meta,gtm"></div>
+          <span class="step-status"><i aria-hidden="true"></i><span class="step-status-text"></span></span>
         </article>
         <article class="step" data-step="1">
-          <div class="step-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 8V4M9 13h.01M15 13h.01M9.5 16.5h5"/></svg></div>
-          <h3 data-i18n="step2t">L'agent IA qualifie</h3>
+          <div class="step-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 8V4M9 13h.01M15 13h.01M9.5 16.5h5"/></svg><span class="step-check" aria-hidden="true">✓</span></div>
+          <span class="step-num">02 / 04</span><h3 data-i18n="step2t">L'agent IA qualifie</h3>
           <p data-i18n="step2p">Appel vocal, SMS ou séquence : il trie, répond et relance selon l'état du contact.</p>
           <div class="step-tools" data-tools="n8n,vapi,retell"></div>
+          <span class="step-status"><i aria-hidden="true"></i><span class="step-status-text"></span></span>
         </article>
         <article class="step" data-step="2">
-          <div class="step-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 5v14M4 12h6M10 5v14M10 12h6M16 5v14M16 12h4"/><circle cx="4" cy="5" r="1.6" fill="currentColor"/><circle cx="10" cy="19" r="1.6" fill="currentColor"/><circle cx="16" cy="9" r="1.6" fill="currentColor"/></svg></div>
-          <h3 data-i18n="step3t">Le CRM orchestre</h3>
+          <div class="step-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 5v14M4 12h6M10 5v14M10 12h6M16 5v14M16 12h4"/><circle cx="4" cy="5" r="1.6" fill="currentColor"/><circle cx="10" cy="19" r="1.6" fill="currentColor"/><circle cx="16" cy="9" r="1.6" fill="currentColor"/></svg><span class="step-check" aria-hidden="true">✓</span></div>
+          <span class="step-num">03 / 04</span><h3 data-i18n="step3t">Le CRM orchestre</h3>
           <p data-i18n="step3p">Pipeline, relances, synchronisations : chaque résultat revient à sa place.</p>
           <div class="step-tools" data-tools="ghl,twilio"></div>
+          <span class="step-status"><i aria-hidden="true"></i><span class="step-status-text"></span></span>
         </article>
         <article class="step" data-step="3">
-          <div class="step-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M8 3v4M16 3v4m-5.5 8 2 2 3.5-3.5"/></svg></div>
-          <h3 data-i18n="step4t">Rendez-vous pris</h3>
+          <div class="step-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M8 3v4M16 3v4m-5.5 8 2 2 3.5-3.5"/></svg><span class="step-check" aria-hidden="true">✓</span></div>
+          <span class="step-num">04 / 04</span><h3 data-i18n="step4t">Rendez-vous pris</h3>
           <p data-i18n="step4p">Vous n'intervenez que là où un humain fait la différence : la conversation.</p>
           <div class="step-tools" data-tools="ghl"></div>
+          <span class="step-status"><i aria-hidden="true"></i><span class="step-status-text"></span></span>
         </article>
+      </div>
+      <div class="film-end" id="film-end">
+        <p data-i18n="filmEnd">Le système est assemblé. Le vôtre peut faire pareil, dès ce soir.</p>
+        <a class="btn btn-lime" href="https://cal.com/yvesjohn/appel-decouverte" target="_blank" rel="noopener" data-i18n="filmEndCta">Réserver un appel →</a>
       </div>
       <div class="film-controls">
         <input class="film-scrub" id="film-scrub" type="range" min="0" max="1000" value="0" step="1"
@@ -1198,6 +1268,11 @@ fr:{
   step4t:"Rendez-vous pris", step4p:"Vous n'intervenez que là où un humain fait la différence : la conversation.",
   fs1:"Lead entrant", fs2:"Agent IA qualifie", fs3:"GoHighLevel orchestre", fs4:"Rendez-vous pris",
   filmHint:"Scrollez pour faire avancer le film",
+  filmStatusWait:["23:47 · en attente","en attente","en attente","en attente"],
+  filmStatusActive:["lead reçu","appel + SMS en cours","pipeline synchronisé","agenda confirmé"],
+  filmStatusDone:["lead reçu ✓","qualifié ✓","synchronisé ✓","confirmé ✓"],
+  filmEnd:"Le système est assemblé. Le vôtre peut faire pareil, dès ce soir.",
+  filmEndCta:"Réserver un appel →",
   filmScrubAria:"Progression du film", filmPrevAria:"Scène précédente", filmNextAria:"Scène suivante",
   domTag:"01 — Domaines de valeur",
   domTitle:"Cinq leviers,<br><span class=\"grad\">un seul système.</span>",
@@ -1327,6 +1402,11 @@ en:{
   step4t:"Appointment booked", step4p:"You only step in where a human makes the difference: the conversation.",
   fs1:"Incoming lead", fs2:"AI agent qualifies", fs3:"GoHighLevel orchestrates", fs4:"Appointment booked",
   filmHint:"Scroll to move the film forward",
+  filmStatusWait:["11:47 pm · waiting","waiting","waiting","waiting"],
+  filmStatusActive:["lead received","call + SMS running","pipeline synced","calendar confirmed"],
+  filmStatusDone:["lead received ✓","qualified ✓","synced ✓","confirmed ✓"],
+  filmEnd:"The system is assembled. Yours can do the same, starting tonight.",
+  filmEndCta:"Book a call →",
   filmScrubAria:"Film progress", filmPrevAria:"Previous scene", filmNextAria:"Next scene",
   domTag:"01 — Value domains",
   domTitle:"Five levers,<br><span class=\"grad\">one system.</span>",
@@ -1841,6 +1921,9 @@ var scrub = document.getElementById("film-scrub");
 var prevBtn = document.getElementById("film-prev");
 var nextBtn = document.getElementById("film-next");
 var stepBtns = document.querySelectorAll(".film-step");
+var flowBoard = document.getElementById("flow-board");
+var filmEnd = document.getElementById("film-end");
+var statusTexts = document.querySelectorAll(".step-status-text");
 var lastScene = -1, currentScene = 0, scrubbing = false;
 function filmRange(){
   var top = film.getBoundingClientRect().top + window.scrollY;
@@ -1861,7 +1944,14 @@ function renderFilm(p){
   steps.forEach(function(s, i){
     s.classList.toggle("on", reduced || i <= scene);
     s.classList.toggle("current", !reduced && i === scene);
+    s.classList.toggle("done", reduced || i < scene || (scene === 3 && p > 0.97));
   });
+  statusTexts.forEach(function(el, i){
+    el.textContent = (reduced || i < scene || (scene === 3 && p > 0.97)) ? t("filmStatusDone")[i]
+      : i === scene ? t("filmStatusActive")[i] : t("filmStatusWait")[i];
+  });
+  flowBoard.style.setProperty("--p", (reduced ? 1 : p).toFixed(4));
+  filmEnd.classList.toggle("show", reduced || p > 0.74);
   stepBtns.forEach(function(b, i){
     b.classList.toggle("active", i === scene);
     b.classList.toggle("done", i < scene);
