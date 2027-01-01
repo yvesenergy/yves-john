@@ -10,13 +10,13 @@
 <meta property="og:site_name" content="Yves John">
 <meta property="og:title" content="Yves John — Automatisation IA, CRM & CMS">
 <meta property="og:description" content="Vos leads se qualifient tout seuls. Systèmes d'automatisation IA, CRM GoHighLevel, WordPress & Shopify — full remote, français et anglais couramment.">
-<meta property="og:image" content="assets/asset-51dcda4e4183.webp">
-<meta property="og:image:alt" content="Yves John, portrait plein pied en blazer bleu marine, chemise blanche et pantalon beige">
+<meta property="og:image" content="assets/asset-8e40487bf169.jpg">
+<meta property="og:image:alt" content="Yves John, portrait tête et épaules, moitié du visage dans l'ombre, chemise noire sur fond anthracite">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Yves John — Automatisation IA, CRM & CMS">
 <meta name="twitter:description" content="Vos leads se qualifient tout seuls. Automatisation IA, CRM GoHighLevel, WordPress & Shopify — full remote.">
-<meta name="twitter:image" content="assets/asset-51dcda4e4183.webp">
-<meta name="twitter:image:alt" content="Yves John, portrait plein pied en blazer bleu marine, chemise blanche et pantalon beige">
+<meta name="twitter:image" content="assets/asset-8e40487bf169.jpg">
+<meta name="twitter:image:alt" content="Yves John, portrait tête et épaules, moitié du visage dans l'ombre, chemise noire sur fond anthracite">
 <link rel="icon" href="data:,">
 <title>Yves John — Automatisation IA, CRM & CMS</title>
 <script>
@@ -196,30 +196,33 @@ html[data-theme="light"] .theme-btn .ico-moon{display:none}
 .node small{color:var(--dim);font-weight:400}
 @keyframes floaty{0%,100%{translate:0 0}50%{translate:0 -14px}}
 .n1{top:15%;left:64.5%;animation:floaty 5s ease-in-out infinite}
-.n3{bottom:10%;left:54%;animation:floaty 5.6s ease-in-out 1s infinite}
-.hero-photo{position:absolute;left:max(16px,calc(50% - 690px));bottom:18px;z-index:2;pointer-events:none;
-  transform:translate3d(calc(var(--px,0)*1.3px),calc(var(--sy,0)*.55px),0);will-change:transform}
-.hero-photo::before{content:"";position:absolute;inset:-6% -38% -2% -38%;z-index:-1;
-  background:radial-gradient(ellipse 62% 46% at 50% 42%,rgba(57,230,255,.17),transparent 68%),
-             radial-gradient(ellipse 54% 34% at 66% 78%,rgba(200,255,61,.12),transparent 70%)}
-.hero-photo::after{content:"";position:absolute;left:0;right:-10%;bottom:-10px;height:36px;z-index:-1;
-  background:radial-gradient(ellipse 52% 50% at 50% 50%,rgba(0,0,0,.62),transparent 70%)}
-.hero-photo img{height:min(clamp(540px,86svh,850px),44vw);width:auto;display:block;
-  filter:drop-shadow(0 24px 44px rgba(0,0,0,.45))}
-html[data-theme="light"] .hero-photo img{filter:drop-shadow(0 22px 36px rgba(20,40,28,.32)) brightness(1.01)}
-html[data-theme="light"] .hero-photo::after{background:radial-gradient(ellipse 50% 50% at 50% 50%,rgba(20,40,28,.3),transparent 70%)}
+.n3{bottom:3.5%;left:56%;animation:floaty 5.6s ease-in-out 1s infinite}
+/* portrait tête et épaules : grande carte arrondie à gauche, fond anthracite assumé
+   comme un tirage studio — lisible et propre en thème clair comme sombre */
+.hero-photo{position:absolute;left:max(20px,calc(50% - 690px));top:50%;z-index:2;pointer-events:none;
+  width:clamp(300px,29vw,450px);aspect-ratio:4/5;border-radius:28px;
+  box-shadow:0 34px 80px var(--shadow),0 0 0 1px var(--line);
+  transform:translate3d(calc(var(--px,0)*1.3px),calc(-50% + var(--sy,0)*.55px),0) rotate(-1.2deg);will-change:transform}
+.hero-photo::before{content:"";position:absolute;inset:-8% -34% -4% -34%;z-index:-1;
+  background:radial-gradient(ellipse 62% 46% at 50% 40%,rgba(57,230,255,.2),transparent 68%),
+             radial-gradient(ellipse 54% 34% at 66% 80%,rgba(200,255,61,.14),transparent 70%)}
+.hero-photo::after{content:"";position:absolute;inset:0;border-radius:inherit;z-index:1;
+  background:linear-gradient(180deg,transparent 62%,rgba(0,0,0,.32));
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
+.hero-photo img{width:100%;height:100%;display:block;object-fit:cover;object-position:50% 30%;
+  border-radius:inherit}
 .lang-badge{position:absolute;top:96px;right:28px;z-index:6;display:inline-flex;align-items:center;gap:9px;
   border:1px solid var(--line);border-radius:999px;padding:9px 16px;background:var(--glass2);backdrop-filter:blur(8px);
   font-family:"JetBrains Mono",monospace;font-size:.8rem;font-weight:600;color:var(--muted)}
 .lang-badge i{width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan);flex:none}
 .hero-inner{position:relative;width:min(1380px,100% - 40px);margin-inline:auto}
-.hero-top{margin-left:clamp(250px,23vw,350px);position:relative;z-index:3}
-.h1-wrap{position:relative;z-index:1;margin-top:14px;margin-left:clamp(110px,10.5vw,180px)}
+.hero-top{margin-left:clamp(335px,31.5vw,495px);position:relative;z-index:3}
+.h1-wrap{position:relative;z-index:1;margin-top:14px;margin-left:clamp(335px,31.5vw,495px)}
 .h1-wrap h1{position:relative;
   transform:translate3d(calc(var(--px,0)*-.9px),calc(var(--sy,0)*-.45px),0);will-change:transform}
 h1 .line:nth-child(2){padding-left:.18em}
 h1 .line:nth-child(3){padding-left:.42em}
-.hero-bottom{position:relative;z-index:3;margin-left:clamp(250px,25vw,430px);display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:28px;align-items:start;margin-top:10px}
+.hero-bottom{position:relative;z-index:3;margin-left:clamp(335px,31.5vw,495px);display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:28px;align-items:start;margin-top:10px}
 @media(max-width:900px){.node{display:none}}
 @media(max-width:1100px){.hero-bottom{grid-template-columns:minmax(0,1fr) 232px;gap:22px}}
 .kicker{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:999px;
@@ -299,28 +302,34 @@ h1 .line:nth-child(3)>span{animation-delay:.26s}
 .notif-b{bottom:30%;left:-20%}
 .notif-c{bottom:-4%;right:-10%}
 @media(max-width:900px){.notif-b{left:0}.notif-a{right:0}.notif-c{right:0}}
-.scroll-hint{position:absolute;bottom:10px;left:33%;z-index:3;color:var(--dim);
+.scroll-hint{position:absolute;bottom:10px;left:max(20px,calc(50% - 690px));
+  width:clamp(300px,29vw,450px);z-index:3;color:var(--dim);
   font-family:"JetBrains Mono",monospace;font-size:.76rem;letter-spacing:.18em;text-align:center}
 .scroll-hint::after{content:"";display:block;width:1px;height:38px;margin:8px auto 0;
   background:linear-gradient(var(--lime-t),transparent);animation:drip 1.8s ease-in-out infinite}
 @keyframes drip{0%{transform:scaleY(0);transform-origin:top}55%{transform:scaleY(1);transform-origin:top}56%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 @media(max-width:900px){.scroll-hint{display:none}}
 @media(max-width:900px){
-  .hero{min-height:0;padding:0 0 56px}
-  .hero-photo{left:auto;right:14px;top:96px;bottom:auto}
-  .hero-photo img{height:min(40svh,500px)}
-  .hero-inner{width:calc(100% - 32px);padding-top:23svh}
-  .hero-top,.hero-bottom{margin-left:0}
-  .kicker{font-size:.7rem;padding:7px 12px}
-  .h1-wrap{margin-left:0;margin-top:12px}
-  h1{font-size:clamp(1.9rem,8.2vw,4.8rem)}
-  h1 .line:nth-child(1){padding-left:.9em}
-  h1 .line:nth-child(2){padding-left:0}
-  h1 .line:nth-child(3){padding-left:.55em}
+  /* mobile : portrait en haut à droite, badge + kicker en colonne à gauche,
+     titre en dessous — visage entier, aucun chevauchement */
+  .hero{--hero-card-w:min(44vw,264px);min-height:0;padding:0 0 56px}
+  .hero-photo{left:auto;right:16px;top:92px;width:var(--hero-card-w);border-radius:22px;
+    transform:translate3d(calc(var(--px,0)*.6px),calc(var(--sy,0)*.3px),0) rotate(-1.2deg)}
+  .hero-inner{width:calc(100% - 32px);padding-top:0}
+  .hero-top{position:absolute;left:0;top:164px;margin-left:0;
+    width:calc(100vw - var(--hero-card-w) - 64px)}
+  .hero-bottom{margin-left:0}
+  .kicker{font-size:.7rem;padding:9px 13px;border-radius:18px;line-height:1.5;align-items:flex-start}
+  .h1-wrap{margin-left:0;margin-top:calc(var(--hero-card-w)*1.25 + 122px)}
+  h1{font-size:clamp(1.9rem,8.6vw,4.8rem)}
+  h1 .line:nth-child(1){padding-left:0}
+  h1 .line:nth-child(2){padding-left:.32em}
+  h1 .line:nth-child(3){padding-left:.64em}
   h1 .outline{-webkit-text-stroke-width:2px}
   .hero-bottom{grid-template-columns:1fr;gap:40px;margin-top:14px}
-  .hero-sub{padding-right:84px}
-  .lang-badge{top:96px;left:16px;right:auto;font-size:.68rem;padding:8px 12px;max-width:calc(100% - 150px)}
+  .hero-sub{padding-right:0}
+  .lang-badge{top:92px;left:16px;right:auto;font-size:.68rem;padding:9px 13px;border-radius:18px;
+    line-height:1.45;align-items:flex-start;width:calc(100vw - var(--hero-card-w) - 64px)}
   .agent-zone{margin-top:6px}
 }
 
@@ -760,7 +769,7 @@ footer a:hover{color:var(--lime-t)}
   <div class="node n3" data-depth="-14" aria-hidden="true"><span class="mono-badge" style="background:#111827">VAPI</span>VAPI <small data-i18n="nodeVapi">appel IA</small></div>
 
   <div class="hero-photo">
-    <img src="assets/asset-51dcda4e4183.webp" alt="Yves John, portrait plein pied détouré en blazer bleu marine, chemise blanche et pantalon beige" width="680" height="2102" fetchpriority="high" id="hero-img">
+    <img src="assets/asset-8e40487bf169.jpg" alt="Yves John, portrait tête et épaules, moitié du visage dans l'ombre, chemise noire sur fond anthracite" width="2816" height="3520" fetchpriority="high" id="hero-img">
   </div>
   <span class="lang-badge"><i aria-hidden="true"></i><span data-i18n="langBadge">Français et anglais couramment</span></span>
 
@@ -1267,7 +1276,7 @@ fr:{
   footBook:"Réserver un appel",
   footTop:"Retour au début ↑",
   lbNote:"Schéma du workflow, reconstitué à partir du système réel décrit dans le cas — ce n'est pas une capture d'écran de l'éditeur.",
-  heroAlt:"Yves John, portrait plein pied détouré en blazer bleu marine, chemise blanche et pantalon beige",
+  heroAlt:"Yves John, portrait tête et épaules, moitié du visage dans l'ombre, chemise noire sur fond anthracite",
   contactAlt:"Yves John assis jambes croisées dans un fauteuil noir, costume bleu nuit et chemise noire, en lumière naturelle",
   contactPhotoCap:"Full remote · français et anglais couramment",
   orbAria:"L'agent d'Yves John — cliquez pour lui parler",
@@ -1395,7 +1404,7 @@ en:{
   footBook:"Book a call",
   footTop:"Back to top ↑",
   lbNote:"Workflow diagram, rebuilt from the real system described in the case — this is not a screenshot of the editor.",
-  heroAlt:"Yves John, full-length cut-out portrait in a navy blazer, white shirt and beige trousers",
+  heroAlt:"Yves John, head-and-shoulders portrait, half of his face in shadow, black shirt on a charcoal background",
   contactAlt:"Yves John seated with legs crossed in a black armchair, midnight-blue suit and black shirt, in natural light",
   contactPhotoCap:"Full remote · fluent in French and English",
   orbAria:"Yves John's agent — click to talk to it",
